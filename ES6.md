@@ -1,1 +1,2 @@
-Welcome to the Demo_React_Native wiki!
+### Module
+http://exploringjs.com/es6/ch_modules.html
