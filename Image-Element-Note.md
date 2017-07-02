@@ -1,0 +1,2 @@
+# resizeMode:
+* repear: only iOS
