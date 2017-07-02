@@ -18,6 +18,5 @@ There are many components or attributes, styles which are supported only one pla
 # TextInput
     ## Attribute List
         ### underlineColorAndroid
-        ### Specify underline text color of TextInput![](https://i.stack.imgur.com/2we2H.png)
-
-
+        ### Specify underline text color of TextInput!
+        ![No Image](https://i.stack.imgur.com/2we2H.png)
