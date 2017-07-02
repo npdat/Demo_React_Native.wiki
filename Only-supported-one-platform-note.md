@@ -4,13 +4,13 @@ There are many components or attributes, styles which are supported only one pla
     Brief description
     OS support
     Solution -> Your solution to cross platform this component( Can empty)
-    h2 - Attribute List -> List of attribute not supported on all platforms
-        h3 - [Attribute Name]
+    Attribute List -> List of attribute not supported on all platforms
+        [Attribute Name]
         Brief description
         OS support
         Solution
-    h2 - Style List -> List of attribute not supported on all platforms
-        h3 - [Style Name]
+    Style List -> List of attribute not supported on all platforms
+        [Style Name]
         Brief description
         OS support
         Solution
@@ -23,12 +23,12 @@ There are many components or attributes, styles which are supported only one pla
 ## OS support: 
     Both
 ## Attribute List
-    Name: underlineColorAndroid, specify this attribute to 'transparent' to hide the underline text
-    Description: Specify underline text color of TextInput
+    Name: underlineColorAndroid
+    Description: Specify underline text color of TextInput, specify this attribute to 'transparent' to hide the underline text
 
 ![No Image](https://i.stack.imgur.com/2we2H.png)
 
-### OS support: 
-   Only Android
-### Solution: 
-   iOS support by default
+    OS support: 
+        Only Android
+    Solution: 
+        iOS support by default
